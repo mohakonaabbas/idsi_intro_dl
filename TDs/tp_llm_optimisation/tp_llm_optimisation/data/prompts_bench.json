@@ -1,0 +1,22 @@
+[
+  {
+    "id": "struct_json",
+    "type": "structure",
+    "prompt": "Système: Extrais les informations du ticket en JSON strict (categorie, priorite, service, action).\nTicket: Urgent : Mon VPN coupe toutes les 10 minutes depuis la mise à jour Windows, impossible d'accéder au serveur GitLab.\nJSON:"
+  },
+  {
+    "id": "struct_code",
+    "type": "structure",
+    "prompt": "Écris une fonction Python propre et typée qui implémente une recherche dichotomique (binary_search) dans une liste triée d'entiers :\n```python\n"
+  },
+  {
+    "id": "free_explain",
+    "type": "libre",
+    "prompt": "Explique de manière intuitive à un étudiant en informatique pourquoi la bande passante mémoire est le principal goulot d'étranglement lors de la génération de texte par un LLM."
+  },
+  {
+    "id": "free_story",
+    "type": "libre",
+    "prompt": "Rédige un court paragraphe de science-fiction racontant la première conversation entre un robot logisticien autonome et un ingénieur un soir d'hiver."
+  }
+]
